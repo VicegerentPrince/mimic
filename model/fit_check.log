@@ -1,0 +1,10 @@
+Logistic Regression {'train': 0.9843, 'test': 0.9618, 'unseen': 0.6284}
+Naive Bayes {'train': 0.9771, 'test': 0.9575, 'unseen': 0.6511}
+Linear SVM {'train': 0.9986, 'test': 0.9706, 'unseen': 0.5695}
+Random Forest {'train': 1.0, 'test': 0.9714, 'unseen': 0.4743}
+k-NN {'train': 0.9639, 'test': 0.9428, 'unseen': 0.6299}
+Decision Tree {'train': 1.0, 'test': 0.9336, 'unseen': 0.5136}
+MiniLM + LR {'train': 0.9547, 'test': 0.9507, 'unseen': 0.6707}
+Loading weights:   0%|          | 0/106 [00:00<?, ?it/s]Loading weights:  54%|█████▍    | 57/106 [00:00<00:00, 541.42it/s]Loading weights: 100%|██████████| 106/106 [00:00<00:00, 822.84it/s]
+DeBERTa-v3-small {'train': 0.9929, 'val': 0.9901, 'test': 0.9881, 'unseen': 0.787}
+done

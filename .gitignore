@@ -1,0 +1,23 @@
+# environments
+.venv/
+.venv-gpu/
+__pycache__/
+.ipynb_checkpoints/
+
+# too big for GitHub: the fine-tuned DeBERTa weights live on the Hugging Face Space
+model/*
+!model/mimic_v2.joblib
+!model/*results.json
+!model/fit_check.json
+!model/*.log
+web/deberta/
+web_v2/
+
+# raw downloads and experiments that were not used for the reported results
+data/extra/
+data/combined/
+space/
+fallback/
+submission/
+MIMIC_Assignment4/
+MIMIC_Assignment4.zip

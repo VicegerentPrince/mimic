@@ -1,0 +1,39 @@
+Script - Course Feedback
+
+Recite Bismillah
+
+Respected All
+
+Assalam O Alaikom
+
+First of all, I am grateful to my respected teacher, Dr. Adeel, for providing me an opportunity
+to give my feedback on the Machine Learning Fundamentals course.
+
+My feedback is mainly divided into three parts:
+
+1. What I have learned from this course.
+2. What the strengths of this course are.
+3. My humble suggestions for improvement.
+
+The three things that I learned from this course are:
+
+1. Turning raw text into features with TF-IDF and comparing different classifiers on it.
+2. Fine-tuning a transformer, DeBERTa-v3, on a GPU for a real task.
+3. That a high test score can hide weak results on data from a new source.
+
+The three strengths of this course are:
+
+1. We worked on real, unstructured data instead of toy examples.
+2. We had the freedom to use Hugging Face models alongside scikit-learn.
+3. Deploying the model made the project usable outside the notebook.
+
+The three humble suggestions for improvement are:
+
+1. A guided lab on fine-tuning transformers on Colab or a GPU.
+2. More time on testing models with unseen and adversarial data.
+3. A short session on deploying models to Hugging Face Spaces.
+
+To conclude, this course took me from basic classifiers to building, testing and deploying
+a working machine learning system, and I am thankful for it.
+
+Jazak Allah Khair

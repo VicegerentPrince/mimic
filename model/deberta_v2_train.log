@@ -1,0 +1,34 @@
+Device: cuda NVIDIA RTX A3000 Laptop GPU
+Loading weights:   0%|          | 0/102 [00:00<?, ?it/s]Loading weights: 100%|██████████| 102/102 [00:00<00:00, 3237.47it/s]
+epoch 1 step 0/1258 loss 0.6748
+epoch 1 step 200/1258 loss 0.1332
+epoch 1 step 400/1258 loss 0.1542
+epoch 1 step 600/1258 loss 0.0033
+epoch 1 step 800/1258 loss 0.0013
+epoch 1 step 1000/1258 loss 0.0021
+epoch 1 step 1200/1258 loss 0.0025
+Epoch 1: train loss 0.1398  val F1 0.9876
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:07<00:00,  7.82s/it]Writing model shards: 100%|██████████| 1/1 [00:07<00:00,  7.83s/it]
+epoch 2 step 0/1258 loss 0.0012
+epoch 2 step 200/1258 loss 0.0046
+epoch 2 step 400/1258 loss 0.0013
+epoch 2 step 600/1258 loss 0.0016
+epoch 2 step 800/1258 loss 0.0008
+epoch 2 step 1000/1258 loss 0.0017
+epoch 2 step 1200/1258 loss 0.0008
+Epoch 2: train loss 0.0356  val F1 0.9851
+epoch 3 step 0/1258 loss 0.0008
+epoch 3 step 200/1258 loss 0.0005
+epoch 3 step 400/1258 loss 0.0004
+epoch 3 step 600/1258 loss 0.0006
+epoch 3 step 800/1258 loss 0.0017
+epoch 3 step 1000/1258 loss 0.0004
+epoch 3 step 1200/1258 loss 0.0003
+Epoch 3: train loss 0.0157  val F1 0.9865
+Loading weights:   0%|          | 0/106 [00:00<?, ?it/s]Loading weights: 100%|██████████| 106/106 [00:00<00:00, 2934.47it/s]
+test {'accuracy': 0.9880763116057234, 'precision': 0.9870259481037924, 'recall': 0.9831013916500994, 'f1': 0.9850597609561753}
+external {'accuracy': 0.7870090634441088, 'precision': 0.7364341085271318, 'recall': 0.7224334600760456, 'f1': 0.7293666026871402}
+stress {'accuracy': 0.8071428571428572, 'precision': 0.9559870550161812, 'recall': 0.8022813688212928, 'f1': 0.8724158298877732}
+roman_urdu {'accuracy': 0.5365853658536586, 'precision': 0.5210084033613446, 'recall': 1.0, 'f1': 0.6850828729281768}
+train_minutes 78.0
+exit=0

@@ -1,0 +1,10 @@
+numpy
+pandas
+pyarrow
+scikit-learn
+matplotlib
+seaborn
+joblib
+torch
+transformers
+onnxruntime

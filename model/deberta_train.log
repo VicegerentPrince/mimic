@@ -1,0 +1,50 @@
+Device: cuda NVIDIA RTX A3000 Laptop GPU
+Loading weights:   0%|          | 0/102 [00:00<?, ?it/s]Loading weights: 100%|██████████| 102/102 [00:00<00:00, 2814.88it/s]
+[transformers] [1mDebertaV2ForSequenceClassification LOAD REPORT[0m from: microsoft/deberta-v3-small
+Key                                     | Status     | 
+----------------------------------------+------------+-
+mask_predictions.dense.weight           | UNEXPECTED | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED | 
+mask_predictions.classifier.weight      | UNEXPECTED | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED | 
+lm_predictions.lm_head.bias             | UNEXPECTED | 
+mask_predictions.classifier.bias        | UNEXPECTED | 
+mask_predictions.dense.bias             | UNEXPECTED | 
+pooler.dense.weight                     | MISSING    | 
+classifier.weight                       | MISSING    | 
+pooler.dense.bias                       | MISSING    | 
+classifier.bias                         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+epoch 1 step 0/1658 loss 0.6416
+epoch 1 step 200/1658 loss 0.0073
+epoch 1 step 400/1658 loss 0.0034
+epoch 1 step 600/1658 loss 0.0062
+epoch 1 step 800/1658 loss 0.3507
+epoch 1 step 1000/1658 loss 0.0015
+epoch 1 step 1200/1658 loss 0.1204
+epoch 1 step 1400/1658 loss 0.0023
+epoch 1 step 1600/1658 loss 0.0007
+Epoch 1: train loss 0.1188  val F1 0.9851
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:03<00:00,  3.06s/it]Writing model shards: 100%|██████████| 1/1 [00:03<00:00,  3.06s/it]
+epoch 2 step 0/1658 loss 0.0025
+epoch 2 step 200/1658 loss 0.0024
+epoch 2 step 400/1658 loss 0.0017
+epoch 2 step 600/1658 loss 0.0006
+epoch 2 step 800/1658 loss 0.0007
+epoch 2 step 1000/1658 loss 0.0003
+epoch 2 step 1200/1658 loss 0.0008
+epoch 2 step 1400/1658 loss 0.0007
+epoch 2 step 1600/1658 loss 0.0177
+Epoch 2: train loss 0.0314  val F1 0.9861
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:02<00:00,  2.67s/it]Writing model shards: 100%|██████████| 1/1 [00:02<00:00,  2.67s/it]
+epoch 3 step 0/1658 loss 0.0012
+epoch 3 step 200/1658 loss 0.0005
+epoch 3 step 400/1658 loss 0.0024
+epoch 3 step 600/1658 loss 0.0004
