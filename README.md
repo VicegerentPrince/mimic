@@ -57,12 +57,10 @@ The app is a static Hugging Face Space, and both models run in the visitor's bro
 |:--|:--|
 | `MIMIC_v2.ipynb` | Final notebook: data, TF-IDF, 6 classical models, MiniLM + LR, DeBERTa, results and error analysis |
 | `MIMIC.ipynb` | First version: 6 classical models on xTRam1 only |
-| `build_notebook_v2.py` | Generates `MIMIC_v2.ipynb` |
 | `train_transformer.py` | Fine-tunes DeBERTa-v3-small on the GPU |
 | `train_embed.py`, `train_v2.py` | MiniLM + LR, and the deployed TF-IDF + LR model |
 | `fit_check.py` | Train vs test accuracy for every model (overfitting check) |
-| `export_onnx.py`, `export_onnx_pc.py` | Export DeBERTa to int8 ONNX for the browser |
-| `add_everyday.py`, `ensemble_check.py` | Experiments: adding everyday requests (CLINC150) and combining models |
+| `export_onnx.py` | Exports DeBERTa to int8 ONNX for the browser |
 | `results_v2.csv` | Results table |
 | `data/combined_v2/` | Train, validation, test and the extra test sets (unseen, disguised, Roman Urdu) |
 | `model/` | Deployed TF-IDF + LR model, DeBERTa scores and training logs |
